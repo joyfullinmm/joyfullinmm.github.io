@@ -1,2 +1,3 @@
 # joyfullinmm.github.io
-Hi, This is Jifan Sun.
+Name: Jifan Sun
+Email: 202330690652@mail.scut.edu.cn
